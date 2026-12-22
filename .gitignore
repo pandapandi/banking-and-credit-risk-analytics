@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+.venv-1/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local database and datasets
+data/*.db
+data/*.xls
+data/*.xlsx
+data/test_portfolio_ecl.csv
+
+# Secrets
+.streamlit/secrets.toml
+.env
